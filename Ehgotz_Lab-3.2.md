@@ -1,2 +1,2 @@
-Make sure you understand ARP
-Make sure you know how to capture a packet and how to look through network traffic. 
+In this lab I learned how to read and understand how packets are sent through other computers.
+Make sure you understand ARP: ARP is the communication protocol to discover link layer addresses.
