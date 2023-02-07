@@ -8,7 +8,7 @@ In this lab I learned how to find the source and destination MAC address as well
 > 
 Typing in IPconfig/all
 > 
-**What is Wireshark and how to use it. **
+**What is Wireshark and how to use it.**
 > 
 Wireshark captures packets from a network connection
 > 
