@@ -1,1 +1,1 @@
-a
+In this lab I learned how to connect PCs to a switch, configure the PCs IP address and subnet mask, and use the switches command to show the mac address's and ports for the PCs.
