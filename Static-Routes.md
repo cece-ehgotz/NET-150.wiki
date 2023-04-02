@@ -1,0 +1,1 @@
+For static routing you should enter the default gateways for the network addresses.
