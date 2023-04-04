@@ -1,0 +1,1 @@
+In this lab I learned how to ping with both RIP routing and static routing. 
