@@ -11,7 +11,7 @@ Configuring an interface as an access port:
 3. under that interface select access
 4. choose the VLAN for it
 > 
-Configuring an interface as an trunk port
+Configuring an interface as an trunk port:
 1. On you machine go to config 
 2. Choose the interface you'd like to make as an trunk port
 3. Under that interface select trunk
